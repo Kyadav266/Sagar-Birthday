@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Happy Birthday Sagar 🎉</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+
+    body {
+      margin: 0;
+      background: #020617;
+      color: #fff;
+      font-family: Georgia, "Times New Roman", serif;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    .page {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 16px;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 720px;
+      padding: 34px 22px;
+      border-radius: 24px;
+      background: rgba(255,255,255,.07);
+      border: 1px solid rgba(255,255,255,.15);
+      animation: appear .8s ease;
+    }
+
+    @keyframes appear {
+      from { transform: translateY(30px); opacity: 0; }
+    }
+
+    h1 {
+      color: #f8d87c;
+      font-size: clamp(32px, 8vw, 60px);
+      margin: 8px 0 18px;
+      text-shadow: 0 0 25px rgba(248,216,124,.44);
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.75;
+    }
+
+    b { color: #f8d87c; }
+
+    .big {
+      display: block;
+      margin: 6px 0;
+      font-size: clamp(26px, 7vw, 44px);
+    }
+
+    button {
+      font: bold 17px Georgia, serif;
+      background: #f8d87c;
+      color: #111827;
+      border: 0;
+      border-radius: 99px;
+      padding: 14px 28px;
+      margin-top: 20px;
+      cursor: pointer;
+    }
+
+    .cake {
+      font-size: 110px;
+      line-height: 1.2;
+    }
+
+    .candles {
+      min-height: 44px;
+      font-size: 34px;
+      letter-spacing: 8px;
+    }
+
+    .gift {
+      padding: 0;
+      background: none;
+      font-size: 90px;
+      animation: bounce 1.2s ease-in-out infinite;
+    }
+
+    @keyframes bounce {
+      50% { transform: translateY(-12px) rotate(6deg); }
+    }
+
+    .note {
+      border: 2px dashed #f8d87c;
+      border-radius: 18px;
+      padding: 6px 18px;
+      animation: appear .6s;
+    }
+
+    svg {
+      width: 100%;
+      max-width: 460px;
+      height: auto;
+    }
+
+    .fx {
+      position: fixed;
+      pointer-events: none;
+      top: -30px;
+      font-size: 24px;
+      animation: fall linear forwards;
+    }
+
+    @keyframes fall {
+      to { transform: translateY(115vh) rotate(360deg); }
+    }
+  </style>
+</head>
+<body>
+  <section class="page">
+    <div class="card">
+      <div style="font-size:60px">🔐</div>
+      <h1>
+        My Special Human
+        <span class="big">Baaadaaaaa</span>
+      </h1>
+      <p><b>You are officially locked in to this friendship.</b></p>
+      <p>
+        There is no way to escape it now. No exit button, no return policy.
+        You are stuck with me forever! 😄
+      </p>
+      <button data-go="1">I Accept My Fate 💛</button>
+    </div>
+  </section>
+
+  <section class="page" hidden>
+    <div class="card">
+      <h1>
+        Happiest Birthday Sagar
+        <span class="big">(My Baaadaaaaa) 🎉</span>
+      </h1>
+      <p>
+        Sagar, tu sabse best dost hai, dil ka sabse saaf insaan, aisa dost jo
+        ek achhi ladki deserve karti hai. I'm so blessed that you are my special friend.
+      </p>
+      <p>
+        Pehli baar aisa hua mere saath ki kisi dost ne mujhe itna expensive gift diya,
+        mera birthday itna special banaya, mere naam ki ek website bana ke.
+        Main us website ko hamesha sambhal ke rakhungi. Apne pati aur bachchon ko bhi
+        dikhaungi ki <b>Mr. Baadeeeee</b> ne mere liye banaya.
+      </p>
+      <p>
+        Mujhe apne doston se gift lena pasand nahi hai, but jo gift tune mujhe diya,
+        aise gifts leke main bahut special feel karti hoon.
+      </p>
+      <p>
+        Tu hamesha khush rahe. I wish ki tu best human rahe hamesha, teri life mein
+        ek pyaari si ladki aaye jo tujhe hamesha happy rakhe aur tu use.
+        Tujhe life mein woh sab kuch mile jo tu chahta hai.
+      </p>
+      <p><b>Stay healthy, blessed, happy and my friend forever. 💛</b></p>
+      <button data-go="2">Ab Cake Time 🎂</button>
+    </div>
+  </section>
+
+  <section class="page" hidden>
+    <div class="card">
+      <h1>Make a Wish, Sagar</h1>
+      <div class="candles" id="candles">🕯️🕯️🕯️</div>
+      <div class="cake">🎂</div>
+      <button id="blow">Candles Bujhao 🌬️</button>
+      <p>Ab is surprise box par tap karo 👇</p>
+      <button class="gift" id="gift" aria-label="Open the gift box">🎁</button>
+
+      <div class="note" id="note" hidden>
+        <p><b>Lifetime Friendship Gift 🤝</b></p>
+        <p>
+          Is box mein koi cheez nahi, ek waada hai. Khushi ho ya mushkil,
+          ladai ho ya masti, yeh dosti hamesha rahegi.
+        </p>
+        <p>Validity: Lifetime. Expiry date: Kabhi nahi. 💛</p>
+      </div>
+
+      <br>
+      <button data-go="3">Last Surprise ✨</button>
+    </div>
+  </section>
+
+  <section class="page" hidden>
+    <div class="card">
+      <h1>Friends Forever</h1>
+
+      <div id="pic">
+        <svg viewBox="0 0 360 290" role="img" aria-label="Illustration of two best friends">
+          <rect width="360" height="290" rx="22" fill="#27305f"/>
+          <circle cx="305" cy="52" r="26" fill="#f8d87c"/>
+          <path d="M60 290q0-105 62-105t62 105z" fill="#4da3d9"/>
+          <circle cx="122" cy="125" r="43" fill="#e8b28c"/>
+          <path d="M78 122q0-52 44-52t44 52q-24-4-38-26q-18 24-50 26z" fill="#2b1b17"/>
+          <circle cx="107" cy="128" r="4" fill="#222"/>
+          <circle cx="137" cy="128" r="4" fill="#222"/>
+          <path d="M105 144q17 19 34 0" stroke="#7a2e2e" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <path d="M190 110q0-62 48-62t48 62v62h-96z" fill="#3b241d"/>
+          <path d="M176 290q0-105 62-105t62 105z" fill="#ff758f"/>
+          <circle cx="238" cy="125" r="43" fill="#f0c09b"/>
+          <path d="M194 122q0-52 44-52t44 52q-24-4-38-26q-18 24-50 26z" fill="#3b241d"/>
+          <circle cx="223" cy="128" r="4" fill="#222"/>
+          <circle cx="253" cy="128" r="4" fill="#222"/>
+          <path d="M221 144q17 19 34 0" stroke="#7a2e2e" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <text x="180" y="52" font-size="34" text-anchor="middle">💛</text>
+        </svg>
+      </div>
+
+      <p>Sagar aur uski dost, hamesha saath. 💛</p>
+      <button id="party">Celebrate 🎉</button>
+      <button data-go="0">Phir Se Dekho 🔁</button>
+    </div>
+  </section>
+
+  <script>
+    const pages = document.querySelectorAll(".page");
+
+    function rain() {
+      for (let i = 0; i < 50; i++) {
+        const element = document.createElement("div");
+        element.className = "fx";
+        element.textContent = ["🎈", "🎊", "💛", "✨"][i % 4];
+        element.style.left = Math.random() * 92 + "vw";
+        element.style.animationDuration =
+          3 + Math.random() * 3 + "s";
+
+        document.body.appendChild(element);
+        setTimeout(() => element.remove(), 6000);
+      }
+    }
+
+    document.querySelectorAll("[data-go]").forEach(button => {
+      button.onclick = () => {
+        pages.forEach((page, index) => {
+          page.hidden = index !== Number(button.dataset.go);
+        });
+        scrollTo(0, 0);
+        rain();
+      };
+    });
+
+    document.getElementById("blow").onclick = () => {
+      document.getElementById("candles").textContent = "💨 ✨ 💨";
+      rain();
+    };
+
+    document.getElementById("gift").onclick = () => {
+      document.getElementById("note").hidden = false;
+      rain();
+    };
+
+    document.getElementById("party").onclick = rain;
+
+    const img = new Image();
+    img.alt = "Friends";
+    img.style.maxWidth = "100%";
+    img.style.borderRadius = "22px";
+    img.onload = () => document.getElementById("pic").replaceChildren(img);
+    img.src = "friends.jpg";
+  </script>
+</body>
+</html>
